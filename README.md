@@ -116,17 +116,6 @@ Progress is also saved to disk every **50 rows** (configurable via `CHECKPOINT_E
 
 ---
 
-## Cost Estimate
-
-| Products | Serper cost |
-|----------|-------------|
-| 2,300 | **Free** (within 2,500 free-tier quota) |
-| 5,000 | ~$0.75 |
-| 10,000 | ~$1.50 |
-| 50,000 | ~$7.50 |
-
----
-
 ## Logs
 
 A full debug log is written to `matcher.log` in the project root.  
